@@ -28,7 +28,7 @@ variable "memory" {
 }
 
 source "qemu" "ubuntu" {
-  iso_url      = "https://releases.ubuntu.com/stonking/ubuntu-26.10-desktop-amd64.iso"
+  iso_url      = "https://releases.ubuntu.com/26.10/ubuntu-26.10-desktop-amd64.iso"
   iso_checksum = "sha256:19efc38dde60055b192526bfbba075ac1da23992f1b006ddd41cbd30db0d9b0c"
 
   headless         = true

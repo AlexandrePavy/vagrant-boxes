@@ -28,8 +28,8 @@ variable "memory" {
 }
 
 source "qemu" "ubuntu" {
-  iso_url      = "https://releases.ubuntu.com/26.04/ubuntu-26.04-desktop-amd64.iso"
-  iso_checksum = "sha256:487f87faaf547ea30e0aba4d5b53346292571256b25333a978db1692bcee9dd2"
+  iso_url      = "https://releases.ubuntu.com/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+  iso_checksum = "sha256:601e30fbf5d97759367c632e2c33630665039b7e2158fd068403da3ccf1bda1f"
 
   headless         = true
   output_directory = "${path.root}/builds/ubuntu-26.04-desktop-amd64-qemu"
